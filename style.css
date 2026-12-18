@@ -11,3 +11,4 @@ nav{display:flex;justify-content:space-between;gap:1rem;margin:2rem 0;font-size:
 a{color:var(--accent)}ol{padding-left:1.4rem}li{margin:.25rem 0}
 footer{color:var(--muted);font-size:.85rem;border-top:1px solid #9994;margin-top:2.5rem;padding-top:1rem}
 .big{display:inline-block;font-size:1.1rem;margin:.4rem 0 1.4rem}
+h2.st{color:var(--accent);font-size:1.15rem;margin:1.8rem 0 .5rem}
