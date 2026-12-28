@@ -23,6 +23,7 @@
   function keyFromFilename(name) {
     if (!name) return null;
     if (/NoMoreCurse_FULL\.mp3$/i.test(name)) return "complete";
+    if (/The_Stone_Cut_Out_Without_Hands\.mp3$/i.test(name)) return "stone";
     if (/S24_NoMoreCurse\.mp3$/i.test(name)) return "stanza-24";
     var lesson = name.match(/^L(\d+)_NoMoreCurse\.mp3$/i);
     if (lesson) {
@@ -38,6 +39,7 @@
     if (!audio || !audio.dataset) return null;
     var raw = audio.dataset.stanza || audio.dataset.track || "";
     if (!raw) return null;
+    if (/^stone$/i.test(raw)) return "stone";
     if (/^complete$/i.test(raw)) return "complete";
     var n = parseInt(raw, 10);
     if (n >= 1 && n <= 24) return "stanza-" + pad2(n);
@@ -108,6 +110,12 @@
       return {
         path: kind === "play" ? "audio/play/complete" : "audio/finished/complete",
         title: kind === "play" ? "Played Complete Poem" : "Finished Complete Poem"
+      };
+    }
+    if (key === "stone") {
+      return {
+        path: kind === "play" ? "audio/play/stone" : "audio/finished/stone",
+        title: kind === "play" ? "Played The Stone Cut Out Without Hands" : "Finished The Stone Cut Out Without Hands"
       };
     }
     var num = key.replace("stanza-", "");
