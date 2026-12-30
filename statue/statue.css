@@ -1,0 +1,16 @@
+h1{font-size:1.85rem}
+.sub{font-size:1.05rem;line-height:1.5}
+.narration,.closing{margin:0 0 1.15rem;font-size:1.08rem;line-height:1.7}
+.leadin{margin:1.1rem 0 .45rem;color:var(--muted);font-style:italic;font-size:1.02rem}
+h2.st{font-size:1.28rem;margin:2.1rem 0 .7rem}
+h3.subh{color:var(--accent);font-size:1.12rem;line-height:1.35;margin:1.6rem 0 .55rem;font-weight:normal}
+.scripture{margin:0 0 1.35rem;padding:.85rem 1rem .95rem 1.05rem;border-left:4px solid var(--accent);background:color-mix(in srgb, var(--accent) 8%, var(--bg))}
+.scripture .ref{margin:0 0 .45rem;color:var(--accent);font-size:.92rem;font-style:normal;letter-spacing:.01em}
+.scripture p:last-child{margin:0;font-size:1.05rem;line-height:1.7}
+.closing{margin-top:1.4rem}
+nav{justify-content:flex-start}
+@media (max-width:40rem){
+  body{font-size:19px}
+  main{padding:1.25rem 1rem 2.6rem}
+  h1{font-size:1.7rem}
+}
